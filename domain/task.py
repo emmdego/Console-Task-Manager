@@ -10,6 +10,7 @@ class Task:
         if not isinstance(priority, TaskPriority):
             raise ValueError("Invalid priority type")
 
+        self.__id = None
         self.__name = name
         self.__status = status
         self.__priority = priority
@@ -19,6 +20,21 @@ class Task:
     def __str__(self):
         return f'{self.__name}'
 
+    # Representation for the object
+    def __repr__(self):
+        return f"Task(id={self.__id}, name='{self.__name}', status='{self.__status.value}', priority='{self.__priority.value}')"
+
+    
+
+    # Getter and setter for the id
+    @property
+    def id(self):
+        return self.__id
+
+    @id.setter
+    def id(self, new_id):
+        self.__id = new_id
+    
 
     # Getter and setter for the name
     @property
@@ -53,3 +69,18 @@ class Task:
         
         self.__priority = new_priority
     
+
+
+    # Method to convert the objects into dicts for the JSON
+    def to_dict(self):
+        return {"id": self.__id, "name": self.__name, "status": self.__status.value, "priority": self.__priority.value}
+
+    # Method to convert the dicts into objects for the lists
+    @classmethod
+    def from_dict(cls, data: dict):
+        return cls(
+            id=data["id"],
+            name=data["name"],
+            status=TaskStatus(data["status"]),
+            priority=TaskPriority(data["priority"])
+        )

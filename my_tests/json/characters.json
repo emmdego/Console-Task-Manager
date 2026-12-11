@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Goku",
+        "ki": 3000000,
+        "breed": "saiyajin"
+    },
+    {
+        "name": "Krilin",
+        "ki": 18000,
+        "breed": "human"
+    },
+    {
+        "name": "Piccolo",
+        "ki": 1000000,
+        "breed": "namekian"
+    },
+    {
+        "name": "Freezer",
+        "ki": 10000000,
+        "breed": "cold dinasty"
+    }
+]

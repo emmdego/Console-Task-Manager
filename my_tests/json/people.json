@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Emmanuel",
+        "age": 18,
+        "city": "Medellin"
+    },
+    {
+        "name": "Lelouch",
+        "age": 18,
+        "city": "Japan"
+    },
+    {
+        "name": "Eren",
+        "age": 19,
+        "city": "Paradis"
+    }
+]
