@@ -13,27 +13,3 @@ class TasksManager(ABC):
     @abstractmethod
     def save_tasks(self):
         pass
-
-    @abstractmethod
-    def __assign_id(self):
-        pass
-
-    @abstractmethod
-    def create_task(self):
-        pass
-
-    @abstractmethod
-    def edit_task(self):
-        pass
-
-    @abstractmethod
-    def delete_task(self):
-        pass
-
-    @abstractmethod
-    def display_tasks(self):
-        pass
-
-    @abstractmethod
-    def change_task_status(self):
-        pass

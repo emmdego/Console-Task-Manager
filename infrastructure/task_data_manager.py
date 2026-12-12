@@ -1,5 +1,4 @@
 from ..domain.task_manager import TasksManager
-from ..domain.enums import TaskStatus, TaskPriority
 import json
 from ..domain.task import Task
 from pathlib import Path
@@ -32,36 +31,3 @@ class TaskDataManager(TasksManager):
 
         print("Success\n")
 
-
-    def __assign_id(self):
-        self.__tasks[-1].id = self.__next_id
-        self.__next_id += 1
-
-
-    def create_task(self, name, priority=TaskPriority):
-        if not name.strip():
-            raise ValueError("The name can't be empty")
-        
-        if not isinstance(priority, TaskPriority):
-            raise ValueError("Invalid priority type")
-
-        self.__tasks.append(Task(name, TaskStatus.PENDING, TaskPriority(priority)))
-        self.__assign_id()
-
-        print("Success\n")
-        
-
-    def edit_task(self):
-        pass
-
-
-    def delete_task(self):
-        pass
-
-
-    def display_tasks(self):
-        pass
-
-
-    def change_task_status(self):
-        pass    
