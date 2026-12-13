@@ -1,4 +1,4 @@
-from .enums import TaskStatus, TaskPriority
+from domain.enums import TaskStatus, TaskPriority
 
 class Task:
     def __init__(self, name, status: TaskStatus, priority: TaskPriority):
@@ -18,7 +18,7 @@ class Task:
     
     # String for the object
     def __str__(self):
-        return f'{self.__name}'
+        return f"Id {self.id}. {self.name}\nStatus: {self.status}\nPriority: {self.priority}\n"
 
     # Representation for the object
     def __repr__(self):

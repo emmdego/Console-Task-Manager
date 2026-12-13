@@ -2,18 +2,18 @@ from abc import ABC, abstractmethod
 
 class TaskServicesTemplate(ABC):
     def __init__(self, repository):
-        self.__repository = repository
+        self._repository = repository
 
     @abstractmethod
     def display_tasks(self, option):
         pass
 
     @abstractmethod
-    def __verify_id(self, task_id):
+    def _verify_id(self, task_id):
         pass
 
     @abstractmethod
-    def __assign_id(self):
+    def _assign_id(self):
         pass
 
     @abstractmethod
