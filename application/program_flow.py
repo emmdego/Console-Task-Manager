@@ -61,7 +61,10 @@ def run_program():
                         services.change_task_priority(task_id, priority)
                     case 6:
                         task_id = services_presentation.delete_task()
-                        services.delete_task(task_id)
+                        if task_id == None:
+                            continue
+                        else:
+                            services.delete_task(task_id)
                     case 7:
                         services.repository.save_tasks()
                     case 8:

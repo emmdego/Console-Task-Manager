@@ -94,6 +94,7 @@ class ServicesPresentation(TaskServicesPresentation):
             print("PRIORITY")
             for p in TaskPriority:
                 print(f"{counter}. {p.value}")
+                counter += 1
 
             try:
                 prio = int(input("Enter the number of the new priority for the task: "))

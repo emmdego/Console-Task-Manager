@@ -1,7 +1,7 @@
 from domain.enums import TaskStatus, TaskPriority
 
 class Task:
-    def __init__(self, name, status: TaskStatus, priority: TaskPriority):
+    def __init__(self, name, status: TaskStatus, priority: TaskPriority, id: int | None = None):
         # Verifying the status type
         if not isinstance(status, TaskStatus):
             raise ValueError("Invalid status type")
@@ -10,7 +10,7 @@ class Task:
         if not isinstance(priority, TaskPriority):
             raise ValueError("Invalid priority type")
 
-        self.__id = None
+        self.__id = id
         self.__name = name
         self.__status = status
         self.__priority = priority
@@ -48,10 +48,20 @@ class Task:
         self.__name = new_name
 
 
-    # Getter for the status
+    # Getter and setter for the status
     @property
     def status(self):
         return self.__status
+
+    @status.setter
+    def status(self, new_status: TaskStatus):
+        if not isinstance(new_status, TaskStatus):
+            raise ValueError("Invalid status type")
+
+        if new_status == self.status:
+            raise ValueError("The new status is the same as the current status")
+
+        self.__status = new_status
 
 
     # Getter and setter for the priority

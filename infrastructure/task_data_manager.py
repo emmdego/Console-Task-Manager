@@ -15,7 +15,7 @@ class TaskDataManager(TasksManager):
     def _load_tasks(self):
         try:
             with open(self._archive, "r", encoding="utf-8") as archive:
-                raw_data = json.dump(archive)
+                raw_data = json.load(archive)
         except (FileNotFoundError, json.decoder.JSONDecodeError):
             raw_data = []
 

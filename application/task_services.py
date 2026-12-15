@@ -16,7 +16,7 @@ class TaskServices(TaskServicesTemplate):
             case "all":
                 return self._repository._tasks
             case "newest":
-                return self._repository._tasks.reverse()
+                return self._repository._tasks[::-1]
             case "pending":
                 return [t for t in self._repository._tasks if t.status.value == "pending"]
             case "completed":
@@ -30,7 +30,7 @@ class TaskServices(TaskServicesTemplate):
 
 
     def _verify_id(self, task_id):
-        return next((t for t in self._repository._tasks if t == task_id), None)
+        return next((t for t in self._repository._tasks if t.id == task_id), None)
 
     def _assign_id(self):
         self._repository._tasks[-1].id = self._repository._next_id
