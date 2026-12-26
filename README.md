@@ -135,6 +135,9 @@ I used a **Clean Architecture** based on 4 layers(Domain, Application, Infrastru
 ### Explanation of the data saving
 For this project, I chose **JSON files** to be the ones saving the information of the user, principally, because I wanted to practice how to manipulate JSON (load and save) from native python
 
+### Explanation of [my_tests](my_tests/) folder
+I used this folder for tests before implementing something I didn't know, for example, testing the JSON files in python, some specific rules of Enums, etc.
+
 ## License
 This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for more details
 
