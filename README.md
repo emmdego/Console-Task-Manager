@@ -136,7 +136,7 @@ I used a **Clean Architecture** based on 4 layers(Domain, Application, Infrastru
 For this project, I chose **JSON files** to be the ones saving the information of the user, principally, because I wanted to practice how to manipulate JSON (load and save) from native python
 
 ## License
-
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for more details
 
 
 ## Author
