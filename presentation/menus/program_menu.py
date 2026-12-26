@@ -1,2 +1,2 @@
 def program_menu():
-    print("\n!Welcome to the Tasks program!\nWhat do you want to do?\n1. Show tasks\n2. Create tasks\n3. Edit task name\n4. Change task status\n5. Change task priority\n6. Delete task\n7. Save tasks\n8.Exit")
+    print("\n!Welcome to the Tasks program!\nWhat do you want to do?\n1. Show tasks\n2. Create tasks\n3. Edit task name\n4. Change task status\n5. Change task priority\n6. Delete task\n7. Save tasks\n8. Exit")
